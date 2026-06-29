@@ -1,0 +1,6 @@
+{
+  "name": "CivicLens",
+  "description": "See it. Report it. Solve it. An AI-powered civic issue reporting and resolution platform for citizens and local authorities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
